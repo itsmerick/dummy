@@ -1,0 +1,6 @@
+{
+  "name": "TeleDrive",
+  "description": "Secure, unlimited cloud storage powered by the official Telegram API with high-performance multi-connection streaming uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
